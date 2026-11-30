@@ -4,9 +4,9 @@ The weekly content task takes the top 3 unchecked topics, aiming for 2 Learn and
 Format: `- [ ] learn|guide · slug · working title`
 
 ## Queue
-- [ ] learn · google-ads-match-types · Google Ads match types explained: broad, phrase, exact
-- [ ] learn · performance-max-for-beginners · Performance Max: how it works and when to use it
-- [ ] guide · how-long-do-ads-take-to-work · How long does it take for ads to work?
+- [x] learn · google-ads-match-types · Google Ads match types explained: broad, phrase, exact
+- [x] learn · performance-max-for-beginners · Performance Max: how it works and when to use it
+- [x] guide · how-long-do-ads-take-to-work · How long does it take for ads to work?
 - [ ] learn · google-ads-quality-score · Quality Score: what it is and how to improve it
 - [ ] learn · tiktok-ads-for-beginners · TikTok ads for beginners: your first campaign
 - [ ] guide · freelancer-vs-ad-agency · Freelancer vs ad agency: which should you hire?
