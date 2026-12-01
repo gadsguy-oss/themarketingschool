@@ -49,8 +49,13 @@ h2.display{font-size:clamp(34px,5.4vw,56px);margin-bottom:18px}
 
 /* ---------- Top bar ---------- */
 .top{background:var(--navy-deep);color:#cfd6e0;font-size:14px}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
 .brand{font-family:var(--display);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;font-size:18px;text-decoration:none}
+.topnav{display:flex;align-items:center;gap:24px}
+.topnav a{color:#cfd6e0;text-decoration:none;font-weight:600;font-size:14.5px}
+.topnav a:hover{color:#fff}
+.topnav .topcta{background:var(--green);color:#fff;border-radius:8px;padding:9px 16px;font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;font-size:15px}
+@media (max-width:760px){.topnav a:not(.topcta){display:none}}
 
 /* ---------- Hero ---------- */
 .hero{background:radial-gradient(1200px 600px at 85% -10%,#173a66 0%,transparent 60%),var(--navy);color:#fff;padding:56px 0 72px}
@@ -183,7 +188,9 @@ footer a:hover{text-decoration:underline}
 
 <div class="top"><div class="wrap">
   <a class="brand" href="/">The Marketing School</a>
-  <span><a href="/guides" style="color:#cfd6e0;text-decoration:none">Guides</a> &nbsp;·&nbsp; <a href="/learn" style="color:#cfd6e0;text-decoration:none">Learn</a></span>
+  <nav class="topnav" aria-label="Main">
+    <a href="/done-for-you-ads">Done for you</a><a href="/learn">Learn</a><a href="/guides">Guides</a><a href="/contact">Account review</a><a href="#get" class="topcta">Free Blueprint</a>
+  </nav>
 </div></div>
 
 <!-- ================= 1. HERO ================= -->

@@ -20,7 +20,7 @@ A spec is JSON:
   "faqs": [{"q": "...", "a": "..."}],
   "related": [{"href": "/learn/...", "text": "..."}]
 }
-Learn pages get an email signup box. Guide pages get the account review offer box.
+Learn pages get an email signup box. Guide pages get the Ad Leak Blueprint offer box.
 After adding a spec, add its slug to content/registry.json, then run `page` and `index`.
 """
 import datetime, html, json, os, re, sys
@@ -32,34 +32,31 @@ REG = os.path.join(ROOT, "content", "registry.json")
 NAV = """<nav>
   <a class="nav-logo" href="/">The Marketing School</a>
   <ul class="nav-links">
-    <li><a href="/#process">How it works</a></li>
-    <li><a href="/#pricing">Services</a></li>
+    <li><a href="/done-for-you-ads">Done for you</a></li>
     <li><a href="/learn">Learn</a></li>
     <li><a href="/guides">Guides</a></li>
-    <li><a href="/#about">About</a></li>
-    <li class="nav-cta-wrap"><a href="/contact" class="nav-cta"><span class="lg">Free Account Review</span><span class="sm">Book a Review</span></a></li>
+    <li><a href="/contact">Account review</a></li>
+    <li class="nav-cta-wrap"><a href="/#get" class="nav-cta" data-cta-plan="blueprint"><span class="lg">Get the Free Blueprint</span><span class="sm">Free Blueprint</span></a></li>
     <li class="nav-cta-wrap nav-toggle-wrap"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></li>
   </ul>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
-  <a href="/#process">How it works</a>
-  <a href="/#pricing">Services</a>
-  <a href="/done-for-you-ads">Done-for-you ads</a>
+  <a href="/#get">Free Ad Leak Blueprint</a>
+  <a href="/done-for-you-ads">Done for you</a>
   <a href="/learn">Learn ads (free)</a>
   <a href="/guides">Guides</a>
-  <a href="/#about">About</a>
-  <a href="/contact">Contact</a>
+  <a href="/contact">Free account review</a>
 </div>
 <div class="menu-backdrop"></div>"""
 
 FOOTER_TOP = """<footer>
-  <div class="footer-logo">The Marketing School<small>Done-for-you ads. AI built in.</small></div>
+  <div class="footer-logo">The Marketing School<small>Done for you or done with you. AI built in.</small></div>
   <ul class="footer-links">
-    <li><a href="/contact">Free account review</a></li>
-    <li><a href="/#pricing">Services</a></li>
+    <li><a href="/#get">Free blueprint</a></li>
+    <li><a href="/done-for-you-ads">Done for you</a></li>
     <li><a href="/learn">Learn</a></li>
     <li><a href="/guides">Guides</a></li>
-    <li><a href="/#about">About</a></li>
+    <li><a href="/done-for-you-ads">About</a></li>
     <li><a href="/contact">Contact</a></li>
     <li><a href="/privacy">Privacy</a></li>
     <li><a href="/terms">Terms</a></li>
@@ -75,9 +72,9 @@ OFFER_BOX = """<div class="offer-box">
   <p class="offer-kicker">Done-For-You Ads</p>
   <h2>Rather have someone run this for you?</h2>
   <p>We build your ads with AI and run them on 1 or 2 platforms (Google, Meta, TikTok, LinkedIn), install AI in your ad accounts to find wasted spend, write ads, and report results, and send you a monthly results report. Built for businesses spending under $10k a month on ads.</p>
-  <p><a class="btn" href="/contact" data-cta-plan="review">Book a free account review</a></p>
+  <p><a class="btn" href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a></p>
   <p class="offer-guarantee"><strong>If you're not getting better results in 90 days, we'll refund our fee.</strong> <span>Refund covers our fee only. Ad spend paid to Google, Meta, and other platforms isn't refundable.</span></p>
-  <p class="offer-small">Spending $30k+ a month? <a href="/contact" data-cta-plan="allin">Book a free account review</a></p>
+  <p class="offer-small">Spending $30k+ a month? <a href="/contact" data-cta-plan="review">Book a free account review</a></p>
 </div>"""
 
 SIGNUP_BOX = """<div class="learn-signup" id="signup">
@@ -132,8 +129,7 @@ def head(title, desc, url, ld):
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
@@ -214,8 +210,8 @@ def render_page(spec):
                                  f'<meta name="tms:date" content="{spec["date"]}">\n</head>')
     crumb_html = " <span aria-hidden=\"true\">/</span> ".join(
         [f'<a href="{u.replace(SITE, "") or "/"}">{esc(n)}</a>' for n, u in crumbs[:-1]] + [f"<span>{esc(spec['crumb'])}</span>"])
-    cta = ('<a class="btn" href="#signup">Get free guides by email</a>' if sec == "learn"
-           else '<a class="btn" href="/contact" data-cta-plan="review">Book a free account review</a>')
+    cta = ('<a class="btn" href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a><a class="btn btn-ghost" href="#signup">Free guides by email</a>' if sec == "learn"
+           else '<a class="btn" href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a>')
     out += f"""
 <header class="page-hero"><div class="page-hero-inner">
   <div class="crumbs" role="navigation" aria-label="Breadcrumb">{crumb_html}</div>
@@ -230,7 +226,7 @@ def render_page(spec):
 {SIGNUP_BOX if sec == "learn" else OFFER_BOX}
 """
     if sec == "learn":
-        out += '<p class="offer-small">Running ads for a business and want a second set of eyes? <a href="/contact" data-cta-plan="review">Book a free account review</a>.</p>\n'
+        out += '<p class="offer-small">Running ads for a business? <a href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a> and see where your budget leaks.</p>\n'
     if spec.get("faqs"):
         out += '  <section class="faq-block" id="faq">\n    <h2>Questions, answered</h2>\n'
         for f in spec["faqs"]:
@@ -260,15 +256,15 @@ def render_hub(kind, reg):
         lede = "Free, practical tutorials for running paid ads yourself: Google, Meta, TikTok, LinkedIn, tracking, and copy. Written by Evan Baker, who has managed $200M+ in ad spend over 20+ years. New guides every week."
         items = [("/learn/" + s, page_meta("learn", s)) for s in reg["learn"]]
         extra = SIGNUP_BOX
-        cta = '<a class="btn" href="#signup">Get free guides by email</a>'
+        cta = '<a class="btn" href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a><a class="btn btn-ghost" href="#signup">Free guides by email</a>'
     else:
         slug, h1, crumb = "guides", "Guides for business owners buying ads", "Guides"
         title = "Guides: Hiring an Ad Agency, Costs, and AI Ads"
         desc = "Straight answers on hiring an ad agency, what it costs, and how AI fits into running Google and Meta ads."
-        lede = "Straight answers for business owners deciding how to get ads run: hire, learn, or mix both. If you'd rather talk it through, book a free account review and we'll look at your accounts with you."
+        lede = "Straight answers for business owners deciding how to get ads run: hire, learn, or mix both. If you'd rather talk it through, get the free Ad Leak Blueprint and book a free walkthrough so we can look at your accounts with you."
         items = [("/" + s, page_meta("guide", s)) for s in reg["guides"]]
         extra = OFFER_BOX
-        cta = '<a class="btn" href="/contact" data-cta-plan="review">Book a free account review</a>'
+        cta = '<a class="btn" href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a>'
     url = f"{SITE}/{slug}"
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url + "#webpage", "name": title, "url": url, "description": desc,
