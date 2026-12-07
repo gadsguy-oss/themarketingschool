@@ -7,9 +7,9 @@ Format: `- [ ] learn|guide · slug · working title`
 - [ ] learn · google-ads-match-types · Google Ads match types explained: broad, phrase, exact
 - [ ] learn · performance-max-for-beginners · Performance Max: how it works and when to use it
 - [ ] guide · how-long-do-ads-take-to-work · How long does it take for ads to work?
-- [ ] learn · google-ads-quality-score · Quality Score: what it is and how to improve it
-- [ ] learn · tiktok-ads-for-beginners · TikTok ads for beginners: your first campaign
-- [ ] guide · freelancer-vs-ad-agency · Freelancer vs ad agency: which should you hire?
+- [x] learn · google-ads-quality-score · Quality Score: what it is and how to improve it
+- [x] learn · tiktok-ads-for-beginners · TikTok ads for beginners: your first campaign
+- [x] guide · freelancer-vs-ad-agency · Freelancer vs ad agency: which should you hire?
 - [ ] learn · meta-ads-retargeting · Meta retargeting: audiences, windows and creative
 - [ ] learn · landing-page-best-practices-for-ads · Landing pages for paid ads: what actually converts
 - [ ] guide · why-are-my-google-ads-not-converting · Why are my Google Ads not converting?

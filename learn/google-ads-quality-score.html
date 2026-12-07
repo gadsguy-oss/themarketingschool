@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Ads Quality Score: What It Is and How to Improve It | The Marketing School</title>
+<meta name="description" content="What Google Ads Quality Score measures, how to read its three parts, why it isn&#x27;t the auction itself, and the fixes that move CTR, relevance and pages.">
+<link rel="canonical" href="https://www.themarketingschool.com/learn/google-ads-quality-score">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Marketing School">
+<meta property="og:title" content="Google Ads Quality Score: What It Is and How to Improve It | The Marketing School">
+<meta property="og:description" content="What Google Ads Quality Score measures, how to read its three parts, why it isn&#x27;t the auction itself, and the fixes that move CTR, relevance and pages.">
+<meta property="og:url" content="https://www.themarketingschool.com/learn/google-ads-quality-score">
+<meta property="og:image" content="https://www.themarketingschool.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0A2342">
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script src="/lead-config.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.themarketingschool.com/learn/google-ads-quality-score#article",
+      "headline": "Google Ads Quality Score: what it is and how to improve it",
+      "description": "What Google Ads Quality Score measures, how to read its three parts, why it isn't the auction itself, and the fixes that move CTR, relevance and pages.",
+      "url": "https://www.themarketingschool.com/learn/google-ads-quality-score",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {
+        "@type": "Person",
+        "name": "Evan Baker",
+        "url": "https://www.linkedin.com/in/evanabaker/"
+      },
+      "publisher": {
+        "@id": "https://www.themarketingschool.com/#org"
+      },
+      "image": "https://www.themarketingschool.com/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.themarketingschool.com/#website",
+        "name": "The Marketing School",
+        "url": "https://www.themarketingschool.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.themarketingschool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Learn",
+          "item": "https://www.themarketingschool.com/learn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Quality Score",
+          "item": "https://www.themarketingschool.com/learn/google-ads-quality-score"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a good Quality Score in Google Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no official target. Many advertisers treat 7 or above as healthy, but a lower score on a keyword that converts at a cost you're happy with is fine. Focus on fixing any component marked \"Below average\" on your highest-spend keywords."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Quality Score affect cost per click?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not directly. Google says the Quality Score number isn't used in the auction. But the same factors it summarizes, like expected click-through rate, ad relevance and landing page experience, are part of how Google judges ad quality at auction time, and higher quality can mean better positions at lower prices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my keyword show a dash instead of a Quality Score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There haven't been enough searches that exactly match the keyword for Google to calculate a score. It's common with low-volume keywords and isn't a problem by itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take for Quality Score to improve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Expect weeks, not days. Google compares you with other advertisers over roughly the last 90 days, and needs new data after a change. Check the historical Quality Score columns three to four weeks after a change."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Performance Max have a Quality Score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Quality Score is reported for keywords in Search campaigns. Performance Max uses its own reporting, such as asset and search term insights."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.themarketingschool.com/#org",
+      "name": "The Marketing School",
+      "url": "https://www.themarketingschool.com/",
+      "logo": "https://www.themarketingschool.com/apple-touch-icon.png"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<meta name="tms:card" content="Read the 1–10 score, find which of its three parts is weak, and fix that part first.">
+<meta name="tms:date" content="2026-12-07">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">The Marketing School</a>
+  <ul class="nav-links">
+    <li><a href="/done-for-you-ads">Done for you</a></li>
+    <li><a href="/learn">Learn</a></li>
+    <li><a href="/guides">Guides</a></li>
+    <li><a href="/contact">Account review</a></li>
+    <li class="nav-cta-wrap"><a href="/#get" class="nav-cta" data-cta-plan="blueprint"><span class="lg">Get the Free Blueprint</span><span class="sm">Free Blueprint</span></a></li>
+    <li class="nav-cta-wrap nav-toggle-wrap"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></li>
+  </ul>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="/#get">Free Ad Leak Blueprint</a>
+  <a href="/done-for-you-ads">Done for you</a>
+  <a href="/learn">Learn ads (free)</a>
+  <a href="/guides">Guides</a>
+  <a href="/contact">Free account review</a>
+</div>
+<div class="menu-backdrop"></div>
+
+<header class="page-hero"><div class="page-hero-inner">
+  <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/learn">Learn</a> <span aria-hidden="true">/</span> <span>Quality Score</span></div>
+  <div class="eyebrow">Learn · Google Ads</div>
+  <h1>Google Ads Quality Score: what it is and how to improve it</h1>
+  <p class="lede">Quality Score is the 1 to 10 number Google shows next to each keyword. It's useful, but most people misread it. This tutorial shows you what it measures, how to diagnose a low score, and the fixes that actually move it.</p>
+  <div class="hero-ctas"><a class="btn" href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a><a class="btn btn-ghost" href="#signup">Free guides by email</a></div>
+</div></header>
+<main class="wrap article">
+<p class="byline">By Evan Baker · Updated Dec 7, 2026</p>
+<div class="tldr"><p><strong>Short answer:</strong> Quality Score is a 1 to 10 diagnostic Google gives each Search keyword, built from three parts: expected click-through rate, ad relevance and landing page experience. Google says the score itself is not used in the auction, but the things it measures do affect your ad position and what you pay. Find which of the three parts is "Below average" and fix that one first.</p></div>
+
+<section>
+<h2>What is Quality Score in Google Ads?</h2>
+<p>Quality Score is Google's estimate of how good your ad and landing page are for the people searching your keyword, compared with other advertisers who showed for the same search. It's reported per keyword, on a scale of 1 to 10, in Search campaigns.</p>
+<p>The most important thing to understand: <strong>Google describes Quality Score as a diagnostic tool, not an input to the ad auction.</strong> At auction time, Google calculates ad quality fresh for every single search, using things like the exact query, the device and the time of day. Quality Score is a summary of how your keyword has been doing on average, so you can see where to improve.</p>
+<p>That's why chasing the number for its own sake is a mistake. Use it like a warning light on a dashboard. It tells you where to look. It doesn't tell you whether a keyword is profitable. A keyword with a 5/10 that brings in customers at a good cost is a better keyword than a 9/10 that never converts.</p>
+</section>
+
+<section>
+<h2>What are the three parts of Quality Score?</h2>
+<p>Each part gets one of three ratings: <strong>Above average</strong>, <strong>Average</strong> or <strong>Below average</strong>. Google compares you with other advertisers whose ads showed for the same keyword over roughly the last 90 days.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Component</th><th>What it asks</th><th>What usually causes "Below average"</th></tr></thead>
+<tbody>
+<tr><td>Expected click-through rate</td><td>How likely is someone to click your ad when it shows for this keyword?</td><td>Generic headlines, no clear offer, weak match between the search and the ad's promise</td></tr>
+<tr><td>Ad relevance</td><td>How closely does your ad match the intent behind the search?</td><td>Ad groups that mix too many different topics, so one ad has to serve them all</td></tr>
+<tr><td>Landing page experience</td><td>Is the page useful and relevant to the person who clicked?</td><td>Sending every ad to the homepage, slow mobile pages, the searched-for thing buried or missing</td></tr>
+</tbody></table></div>
+<p>Google doesn't publish exactly how the three parts are weighted. Don't rely on formulas you see online that claim to. The practical rule is simpler: whichever part says "Below average" is your fix.</p>
+</section>
+
+<section>
+<h2>How do you check your Quality Score?</h2>
+<ol>
+<li>Go to the keywords view of a Search campaign.</li>
+<li>Open the column settings and find the Quality Score group.</li>
+<li>Add <strong>Quality Score</strong>, <strong>Exp. CTR</strong>, <strong>Ad relevance</strong> and <strong>Landing page exp.</strong></li>
+<li>Optionally add the <strong>(hist.)</strong> versions of those columns. They show what the score was during the date range you've selected, which helps you see whether a change you made helped.</li>
+<li>Sort by cost, highest first. Fix the keywords that spend the most before you worry about the long tail.</li>
+</ol>
+<p>If you see a dash instead of a number, there haven't been enough searches that exactly match that keyword to score it. That's normal for low-volume keywords. Don't panic about it.</p>
+<p>Two other limits: Quality Score is only reported for Search keywords, so you won't see it in Performance Max or Display. And it's a keyword-level number, so it doesn't tell you which of several ads in an ad group is the weak one.</p>
+</section>
+
+<section>
+<h2>How do you improve expected CTR?</h2>
+<p>Expected CTR is about whether people want to click. Here's what we check:</p>
+<ul>
+<li><strong>Put the search in the headline.</strong> If someone searches "emergency plumber," a headline that says "Emergency Plumber, 24/7" will usually beat "Trusted Local Plumbing Experts."</li>
+<li><strong>Give a reason to click.</strong> A price, a speed promise, a guarantee, a free quote. Something specific beats something vague.</li>
+<li><strong>Use your assets.</strong> Sitelinks, callouts and structured snippets make the ad bigger and give people more reasons to click.</li>
+<li><strong>Cut irrelevant searches.</strong> If your keyword shows for searches you don't want, those impressions get few clicks. Clean them up with <a href="/learn/google-ads-negative-keywords">negative keywords</a> and a regular look at the <a href="/learn/google-ads-search-terms-report">search terms report</a>.</li>
+</ul>
+<p>Our tutorial on <a href="/learn/how-to-write-ad-copy">how to write ad copy</a> goes deeper on headlines that earn the click.</p>
+</section>
+
+<section>
+<h2>How do you improve ad relevance?</h2>
+<p>Ad relevance is almost always an account structure problem. If one ad group holds "drain cleaning," "water heater repair" and "bathroom remodel," no single ad can be relevant to all three.</p>
+<ol>
+<li><strong>Group keywords by intent.</strong> One service or one theme per ad group. If you'd want a different headline for a keyword, it probably belongs in a different ad group.</li>
+<li><strong>Write ads for that ad group only.</strong> Use the theme's words in several headlines, in plain language.</li>
+<li><strong>Move strays.</strong> When the search terms report shows a good search landing in the wrong ad group, add it as a keyword where it belongs.</li>
+</ol>
+<p>A rule of thumb we use: if you can't write one headline that fits every keyword in the ad group, split the ad group.</p>
+</section>
+
+<section>
+<h2>How do you improve landing page experience?</h2>
+<p>This is the part people ignore, and it often matters most for whether the click turns into a customer anyway.</p>
+<ul>
+<li><strong>Match the page to the ad.</strong> If the ad says "water heater repair," the page should say "water heater repair" near the top, not "Welcome to our company."</li>
+<li><strong>Make it fast on a phone.</strong> Run the page through Google's PageSpeed Insights and fix the biggest issues it flags, usually oversized images and heavy scripts.</li>
+<li><strong>One clear next step.</strong> Call, book or get a quote. Make it visible without scrolling on mobile.</li>
+<li><strong>Be transparent.</strong> Who you are, where you work, how to contact you. Google's own guidance on landing pages stresses useful, original content and easy navigation.</li>
+</ul>
+<p>Landing page experience changes slowly, because Google needs new data after you fix the page. Give it a few weeks before you judge.</p>
+</section>
+
+<section>
+<h2>Quality Score, Ad Rank and what you pay</h2>
+<p>People often say "a higher Quality Score lowers your cost per click." That's a simplification. Here's the more accurate version.</p>
+<p>Every time your ad is eligible to show, Google calculates <strong>Ad Rank</strong>. Ad Rank uses your bid, the quality of your ad and landing page for that specific search, and other factors like the search context and your assets. Ads with higher Ad Rank get better positions, and how much you actually pay depends partly on the Ad Rank of the advertiser below you.</p>
+<p>Quality Score sits beside that system. It's a summary of how your keyword has done on the same quality factors, averaged over past auctions. So if your Quality Score parts improve, it usually means the real-time quality signals have improved too, which can mean better positions for the same bid. But you can't raise the number and expect the bill to change automatically. Fix the ad and the page, and the score follows.</p>
+</section>
+
+<section>
+<h2>Common Quality Score mistakes</h2>
+<ul>
+<li><strong>Pausing good keywords because of a low score.</strong> If the keyword converts at a cost you're happy with, keep it and improve the weak part.</li>
+<li><strong>Treating it as a daily metric.</strong> It moves slowly. Check it every few weeks, not every morning.</li>
+<li><strong>Stuffing keywords into ads.</strong> Relevance means matching intent, not repeating the keyword in all 15 headlines.</li>
+<li><strong>Ignoring conversion tracking.</strong> Quality Score knows nothing about sales. Make sure <a href="/learn/conversion-tracking-basics">conversion tracking</a> is set up, so you judge keywords on results, not just on the score.</li>
+</ul>
+<h3>A 20-minute Quality Score routine</h3>
+<ol>
+<li>Add the four Quality Score columns and sort keywords by cost over the last 30 days.</li>
+<li>For the top 10 to 20 keywords, note which component says "Below average."</li>
+<li>Expected CTR low: rewrite headlines and add assets.</li>
+<li>Ad relevance low: split the ad group or move the keyword.</li>
+<li>Landing page low: point the ad at a matching page and fix mobile speed.</li>
+<li>Make one round of changes, write down the date, and check the (hist.) columns again in three to four weeks.</li>
+</ol>
+</section>
+<div class="learn-signup" id="signup">
+  <h2>Get the next guide by email</h2>
+  <p>New ads tutorials every week, written by Evan Baker (20+ years running paid media). Free. Unsubscribe any time.</p>
+  <form class="ls-form" novalidate>
+    <input type="text" name="name" placeholder="First name" autocomplete="given-name" aria-label="First name">
+    <input type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>
+    <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit">Send me guides</button>
+  </form>
+  <p class="ls-fine">See our <a href="/privacy" style="color:#C9D3E0">privacy policy</a>.</p>
+</div>
+<p class="offer-small">Running ads for a business? <a href="/#get" data-cta-plan="blueprint">Get the free Ad Leak Blueprint</a> and see where your budget leaks.</p>
+  <section class="faq-block" id="faq">
+    <h2>Questions, answered</h2>
+    <details class="faq-d"><summary>What is a good Quality Score in Google Ads?</summary><p>There's no official target. Many advertisers treat 7 or above as healthy, but a lower score on a keyword that converts at a cost you're happy with is fine. Focus on fixing any component marked "Below average" on your highest-spend keywords.</p></details>
+    <details class="faq-d"><summary>Does Quality Score affect cost per click?</summary><p>Not directly. Google says the Quality Score number isn't used in the auction. But the same factors it summarizes, like expected click-through rate, ad relevance and landing page experience, are part of how Google judges ad quality at auction time, and higher quality can mean better positions at lower prices.</p></details>
+    <details class="faq-d"><summary>Why does my keyword show a dash instead of a Quality Score?</summary><p>There haven't been enough searches that exactly match the keyword for Google to calculate a score. It's common with low-volume keywords and isn't a problem by itself.</p></details>
+    <details class="faq-d"><summary>How long does it take for Quality Score to improve?</summary><p>Expect weeks, not days. Google compares you with other advertisers over roughly the last 90 days, and needs new data after a change. Check the historical Quality Score columns three to four weeks after a change.</p></details>
+    <details class="faq-d"><summary>Does Performance Max have a Quality Score?</summary><p>No. Quality Score is reported for keywords in Search campaigns. Performance Max uses its own reporting, such as asset and search term insights.</p></details>
+  </section>
+  <aside class="related" aria-label="Related pages"><h2>Keep reading</h2><ul><li><a href="/learn/how-to-write-ad-copy">How to write ad copy that converts</a></li><li><a href="/learn/google-ads-search-terms-report">How to read the Google Ads search terms report</a></li><li><a href="/learn/how-to-set-up-google-ads">How to set up your first Google Ads Search campaign</a></li><li><a href="/signs-your-ads-are-wasting-money">Signs your ads are wasting money</a></li></ul></aside>
+</main>
+
+<footer>
+  <div class="footer-logo">The Marketing School<small>Done for you or done with you. AI built in.</small></div>
+  <ul class="footer-links">
+    <li><a href="/#get">Free blueprint</a></li>
+    <li><a href="/done-for-you-ads">Done for you</a></li>
+    <li><a href="/learn">Learn</a></li>
+    <li><a href="/guides">Guides</a></li>
+    <li><a href="/done-for-you-ads">About</a></li>
+    <li><a href="/contact">Contact</a></li>
+    <li><a href="/privacy">Privacy</a></li>
+    <li><a href="/terms">Terms</a></li>
+  </ul>
+  <span class="footer-copy">© 2026 The Marketing School</span>
+  <!-- footer-groups:start -->
+  <div class="footer-groups">
+    <div class="footer-group"><h4>Done-for-you ads</h4><ul><li><a href="/ai-ads-management">AI-powered ads management</a></li><li><a href="/google-ads-management">Google Ads management</a></li><li><a href="/meta-ads-management">Meta ads management</a></li><li><a href="/tiktok-ads-management">TikTok ads management</a></li><li><a href="/linkedin-ads-management">LinkedIn ads management</a></li></ul></div>
+    <div class="footer-group"><h4>Guides</h4><ul><li><a href="/freelancer-vs-ad-agency">Freelancer vs agency</a></li><li><a href="/should-i-hire-an-ad-agency-or-learn-ads-myself">Hire an agency or run ads myself?</a></li><li><a href="/how-much-does-an-ad-agency-cost">How much does an ad agency cost?</a></li><li><a href="/questions-to-ask-before-hiring-an-ad-agency">Questions to ask an ad agency</a></li><li><a href="/signs-your-ads-are-wasting-money">Signs your ads are wasting money</a></li><li><a href="/google-ads-vs-meta-ads">Google Ads vs Meta ads</a></li><li><a href="/guides">All guides →</a></li></ul></div>
+    <div class="footer-group"><h4>Learn ads</h4><ul><li><a href="/learn/google-ads-quality-score">Quality Score</a></li><li><a href="/learn/tiktok-ads-for-beginners">TikTok ads for beginners</a></li><li><a href="/learn/how-to-set-up-google-ads">How to set up Google Ads</a></li><li><a href="/learn/google-ads-negative-keywords">Negative keywords</a></li><li><a href="/learn/google-ads-search-terms-report">Search terms report</a></li><li><a href="/learn/meta-ads-for-beginners">Meta ads for beginners</a></li><li><a href="/learn">All tutorials →</a></li></ul></div>
+  </div>
+  <!-- footer-groups:end -->
+</footer>
+<script>
+document.querySelectorAll('[data-cta-plan]').forEach(function(a){
+  a.addEventListener('click',function(){ try{ window.va&&window.va('event',{name:'package_cta_click',data:{plan:a.getAttribute('data-cta-plan'),location:location.pathname}}); }catch(e){} });
+});
+</script>
+<script src="/site.js"></script>
+</body>
+</html>
