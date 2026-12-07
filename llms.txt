@@ -54,6 +54,8 @@
 <!-- content:start -->
 ## Learn (free tutorials)
 - Hub: https://www.themarketingschool.com/learn
+- Google Ads Quality Score: What It Is and How to Improve It: https://www.themarketingschool.com/learn/google-ads-quality-score
+- TikTok Ads for Beginners: How to Launch Your First Campaign: https://www.themarketingschool.com/learn/tiktok-ads-for-beginners
 - How to Set Up Google Ads: Your First Search Campaign: https://www.themarketingschool.com/learn/how-to-set-up-google-ads
 - Google Ads Negative Keywords: Build Your Starter List: https://www.themarketingschool.com/learn/google-ads-negative-keywords
 - Google Ads Search Terms Report: How to Read and Use It: https://www.themarketingschool.com/learn/google-ads-search-terms-report
@@ -65,6 +67,7 @@
 
 ## Guides
 - Hub: https://www.themarketingschool.com/guides
+- Freelancer vs Ad Agency: Which Should You Hire for Ads?: https://www.themarketingschool.com/freelancer-vs-ad-agency
 - Should I Hire an Ad Agency or Run Ads Myself?: https://www.themarketingschool.com/should-i-hire-an-ad-agency-or-learn-ads-myself
 - How Much Does an Ad Agency Cost?: https://www.themarketingschool.com/how-much-does-an-ad-agency-cost
 - Questions to Ask Before Hiring an Ad Agency (+ Red Flags): https://www.themarketingschool.com/questions-to-ask-before-hiring-an-ad-agency
