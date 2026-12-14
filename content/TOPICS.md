@@ -10,9 +10,9 @@ Format: `- [ ] learn|guide · slug · working title`
 - [ ] learn · google-ads-quality-score · Quality Score: what it is and how to improve it
 - [ ] learn · tiktok-ads-for-beginners · TikTok ads for beginners: your first campaign
 - [ ] guide · freelancer-vs-ad-agency · Freelancer vs ad agency: which should you hire?
-- [ ] learn · meta-ads-retargeting · Meta retargeting: audiences, windows and creative
-- [ ] learn · landing-page-best-practices-for-ads · Landing pages for paid ads: what actually converts
-- [ ] guide · why-are-my-google-ads-not-converting · Why are my Google Ads not converting?
+- [x] learn · meta-ads-retargeting · Meta retargeting: audiences, windows and creative
+- [x] learn · landing-page-best-practices-for-ads · Landing pages for paid ads: what actually converts
+- [x] guide · why-are-my-google-ads-not-converting · Why are my Google Ads not converting?
 - [ ] learn · linkedin-ads-for-beginners · LinkedIn ads for beginners: B2B campaigns that don't burn cash
 - [ ] learn · google-ads-bidding-strategies · Google Ads bidding strategies: which one to use when
 - [ ] guide · is-facebook-advertising-worth-it · Is Facebook advertising worth it for small businesses?
