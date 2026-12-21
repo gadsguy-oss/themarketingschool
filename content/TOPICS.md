@@ -13,9 +13,9 @@ Format: `- [ ] learn|guide · slug · working title`
 - [ ] learn · meta-ads-retargeting · Meta retargeting: audiences, windows and creative
 - [ ] learn · landing-page-best-practices-for-ads · Landing pages for paid ads: what actually converts
 - [ ] guide · why-are-my-google-ads-not-converting · Why are my Google Ads not converting?
-- [ ] learn · linkedin-ads-for-beginners · LinkedIn ads for beginners: B2B campaigns that don't burn cash
-- [ ] learn · google-ads-bidding-strategies · Google Ads bidding strategies: which one to use when
-- [ ] guide · is-facebook-advertising-worth-it · Is Facebook advertising worth it for small businesses?
+- [x] learn · linkedin-ads-for-beginners · LinkedIn ads for beginners: B2B campaigns that don't burn cash
+- [x] learn · google-ads-bidding-strategies · Google Ads bidding strategies: which one to use when
+- [x] guide · is-facebook-advertising-worth-it · Is Facebook advertising worth it for small businesses?
 - [ ] learn · youtube-ads-for-beginners · YouTube ads for beginners
 - [ ] learn · how-to-read-meta-ads-reporting · How to read Meta ads reporting: the metrics that matter
 - [ ] guide · google-ads-for-local-businesses · Google Ads for local businesses: what to expect
