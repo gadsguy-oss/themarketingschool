@@ -16,9 +16,9 @@ Format: `- [ ] learn|guide · slug · working title`
 - [ ] learn · linkedin-ads-for-beginners · LinkedIn ads for beginners: B2B campaigns that don't burn cash
 - [ ] learn · google-ads-bidding-strategies · Google Ads bidding strategies: which one to use when
 - [ ] guide · is-facebook-advertising-worth-it · Is Facebook advertising worth it for small businesses?
-- [ ] learn · youtube-ads-for-beginners · YouTube ads for beginners
-- [ ] learn · how-to-read-meta-ads-reporting · How to read Meta ads reporting: the metrics that matter
-- [ ] guide · google-ads-for-local-businesses · Google Ads for local businesses: what to expect
+- [x] learn · youtube-ads-for-beginners · YouTube ads for beginners
+- [x] learn · how-to-read-meta-ads-reporting · How to read Meta ads reporting: the metrics that matter
+- [x] guide · google-ads-for-local-businesses · Google Ads for local businesses: what to expect
 - [ ] learn · utm-parameters-guide · UTM parameters: how to tag ads so you know what works
 - [ ] learn · ai-tools-for-paid-ads · AI tools for running paid ads (and what not to automate)
 - [ ] guide · what-is-a-good-roas · What is a good ROAS? (and why CAC matters more)
